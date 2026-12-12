@@ -1,3 +1,21 @@
+Object.assign(globalThis, {
+  EMBEDED_SETTINGS: {
+    accID: "",
+    accEmail: "admin@gmail.com",
+    apiToken: "",
+    vlUUID: "1adcd760-8f84-458c-90ef-5c6c523bb648",
+    trPass: "namnnni2",
+    securePath: "admin123",
+    proxyIpMode: "proxyip",
+    proxyIPs: [],
+    prefixes: [],
+    mainDomain: "bpb-worker-panel.nguyenthanhxuanphuocloi.workers.dev",
+    fallback: "",
+    dohUrl: ""
+  }
+});
+
+
 import { EmbededSettings, MainSettings, PanelSettings } from '#types/settings';
 import { deployPages, getPagesDomains, setPagesDomain } from '@api/pages';
 import { deployWorkers, getWorkerDomains, setWorkerDomain } from '@api/workers';
